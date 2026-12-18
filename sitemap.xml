@@ -1,2 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://dallosmaconnerie.fr/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://dallosmaconnerie.fr/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-rambouillet/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-chartres/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-maintenon/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-epernon/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-chevreuse/</loc></url>
+<url><loc>https://dallosmaconnerie.fr/macon-etampes/</loc></url>
+</urlset>
