@@ -114,7 +114,8 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 .ft{display:flex;gap:8px;flex-wrap:wrap;margin:-8px 0 22px}
 .ft button{font:inherit;font-weight:600;font-size:15px;padding:9px 18px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;transition:background .2s,color .2s,transform .2s}
 .ft button:hover{transform:translateY(-2px)}.ft button.on{background:var(--pri);color:var(--onacc);border-color:var(--pri)}
-.gal img.off{display:none}.gal img.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) backwards}
+.gal img.off{display:none}
+.gal.lim img:nth-child(n+17){display:none}.more{text-align:center;margin:26px 0 0}.more[hidden]{display:none}.gal img.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) backwards}
 @keyframes pop{from{opacity:0;transform:scale(.94)}}
 @media(max-width:860px){.ft{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-22px;padding-right:22px}.ft button{white-space:nowrap}}
 .tl{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:24px}.tl figure{margin:0}
@@ -188,7 +189,7 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <section id="realisations"><div class="w">
 <h2 class="rv">Nos réalisations</h2><p class="lead rv">Touchez une photo pour l’agrandir.</p>
 <div class="ft rv" id="ft"><button class="on" data-f="all">Tout</button><button data-f="go">Gros œuvre</button><button data-f="ex">Extension et rénovation</button><button data-f="to">Toiture</button><button data-f="in">Intérieurs</button><button data-f="pi">Placo et isolation</button><button data-f="ca">Carrelage</button></div>
-<div class="gal rv">
+<div class="gal rv lim">
 <img loading="lazy" id="N1" src="images/N1.jpg" alt="Maison rénovée avec bardage bois et surélévation">
 <img loading="lazy" id="I2" src="images/I2.jpg" alt="Surélévation avec bardage bois">
 <img loading="lazy" id="I7" src="images/I7.jpg" alt="Extension et terrasse en pierre">
@@ -202,7 +203,59 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <img loading="lazy" id="N4" src="images/N4.jpg" alt="Intérieur rénové avec escalier métal et bois">
 <img loading="lazy" id="N3" src="images/N3.jpg" alt="Séjour avec parquet et grandes baies vitrées">
 <img loading="lazy" id="N2" src="images/N2.jpg" alt="Chantier de maison neuve en gros œuvre">
-</div></div></section>
+<img loading="lazy" id="R01" src="images/R01.jpg" alt="Maison neuve en parpaings avec toiture en tuiles">
+<img loading="lazy" id="R02" src="images/R02.jpg" alt="Extension en parpaings avec escalier et terrasse en bois">
+<img loading="lazy" id="R03" src="images/R03.jpg" alt="Séjour rénové avec escalier métallique et mezzanine">
+<img loading="lazy" id="R04" src="images/R04.jpg" alt="Salle de bains : baignoire et faïence posées">
+<img loading="lazy" id="R05" src="images/R05.jpg" alt="Charpente posée sur une construction en parpaings">
+<img loading="lazy" id="R06" src="images/R06.jpg" alt="Extension de maison avec soubassement en pierre">
+<img loading="lazy" id="R07" src="images/R07.jpg" alt="Salon rénové avec parquet en chêne">
+<img loading="lazy" id="R08" src="images/R08.jpg" alt="Plaques de plâtre et charpente apparente">
+<img loading="lazy" id="R09" src="images/R09.jpg" alt="Pignon en parpaings et charpente en cours de pose">
+<img loading="lazy" id="R10" src="images/R10.jpg" alt="Extension avec grande baie vitrée et terrasse en bois">
+<img loading="lazy" id="R11" src="images/R11.jpg" alt="Douche à l’italienne en grands carreaux effet marbre">
+<img loading="lazy" id="R12" src="images/R12.jpg" alt="Charpente et liteaux de toiture">
+<img loading="lazy" id="R13" src="images/R13.jpg" alt="Construction neuve en parpaings, charpente en cours">
+<img loading="lazy" id="R14" src="images/R14.jpg" alt="Extension et terrasse en dallage">
+<img loading="lazy" id="R15" src="images/R15.jpg" alt="Cuisine et mezzanine aménagées">
+<img loading="lazy" id="R16" src="images/R16.jpg" alt="Pièce en placo avec poutres apparentes">
+<img loading="lazy" id="R17" src="images/R17.jpg" alt="Gros œuvre d’une maison sur terrain en pente">
+<img loading="lazy" id="R18" src="images/R18.jpg" alt="Rénovation d’une grange en pierre">
+<img loading="lazy" id="R19" src="images/R19.jpg" alt="Escalier métal et bois sur mesure">
+<img loading="lazy" id="R20" src="images/R20.jpg" alt="Salle d’eau avec douche et faïence décorative">
+<img loading="lazy" id="R21" src="images/R21.jpg" alt="Préau avec charpente apparente et tuiles">
+<img loading="lazy" id="R22" src="images/R22.jpg" alt="Extension en parpaings avec soubassement en pierre">
+<img loading="lazy" id="R23" src="images/R23.jpg" alt="Claustra en bois le long d’un escalier">
+<img loading="lazy" id="R24" src="images/R24.jpg" alt="Cloisons en plaques de plâtre">
+<img loading="lazy" id="R25" src="images/R25.jpg" alt="Gros œuvre d’une maison avec charpente en cours de pose">
+<img loading="lazy" id="R26" src="images/R26.jpg" alt="Extension de maison avec terrasse">
+<img loading="lazy" id="R27" src="images/R27.jpg" alt="Escalier en bois avec claustra">
+<img loading="lazy" id="R28" src="images/R28.jpg" alt="Salle d’eau carrelée avec douche">
+<img loading="lazy" id="R29" src="images/R29.jpg" alt="Garage en parpaings sur dalle béton">
+<img loading="lazy" id="R30" src="images/R30.jpg" alt="Extension enduite avec terrasse en dallage">
+<img loading="lazy" id="R31" src="images/R31.jpg" alt="Grande pièce sous charpente avec verrière">
+<img loading="lazy" id="R32" src="images/R32.jpg" alt="Liteaux posés sur toiture">
+<img loading="lazy" id="R33" src="images/R33.jpg" alt="Coulage d’une dalle béton avec camion pompe">
+<img loading="lazy" id="R34" src="images/R34.jpg" alt="Garage avec portes en bois">
+<img loading="lazy" id="R35" src="images/R35.jpg" alt="Cuisine rénovée avec carrelage">
+<img loading="lazy" id="R36" src="images/R36.jpg" alt="Salle de bains avec douche et miroir lumineux">
+<img loading="lazy" id="R37" src="images/R37.jpg" alt="Fondations d’une maison neuve">
+<img loading="lazy" id="R38" src="images/R38.jpg" alt="Maison rénovée avec soubassement en pierre">
+<img loading="lazy" id="R39" src="images/R39.jpg" alt="Pièce de vie avec escalier et claustra en bois">
+<img loading="lazy" id="R40" src="images/R40.jpg" alt="Pièce en placo avant finitions">
+<img loading="lazy" id="R41" src="images/R41.jpg" alt="Dalle béton d’une extension">
+<img loading="lazy" id="R42" src="images/R42.jpg" alt="Petite extension avec terrasse en bois">
+<img loading="lazy" id="R43" src="images/R43.jpg" alt="Combles aménagés avec fenêtres de toit">
+<img loading="lazy" id="R44" src="images/R44.jpg" alt="WC suspendu et carrelage mural">
+<img loading="lazy" id="R45" src="images/R45.jpg" alt="Maison avec terrasse en dallage">
+<img loading="lazy" id="R46" src="images/R46.jpg" alt="Pièce lumineuse avec grandes baies vitrées">
+<img loading="lazy" id="R47" src="images/R47.jpg" alt="Terrasse en dallage avec marches arrondies">
+<img loading="lazy" id="R48" src="images/R48.jpg" alt="Cuisine sous escalier avec carrelage">
+<img loading="lazy" id="R49" src="images/R49.jpg" alt="Douche carrelée en grès effet bois">
+<img loading="lazy" id="R50" src="images/R50.jpg" alt="Pièce rénovée avec murs en pierre et parquet">
+</div>
+<p class="more"><button class="btn o" type="button" id="more">Voir plus de réalisations</button></p>
+</div></section>
 <dialog id="lb"><img alt=""></dialog>
 
 <section id="avant-apres"><div class="w">
@@ -284,9 +337,10 @@ if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.card').forEa
 document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.25)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})})}
 document.querySelector('.intro img').src=document.querySelector('.brand img').src;
 addEventListener('resize',pl);pl();
-var cats={N2:'go',I8:'go',I5:'go to',I7:'go ex',I2:'ex',N1:'ex',I4:'to',I6:'in',I9:'in pi',N3:'in pi',I10:'in ca',N4:'in ca',N5:'in'},gi=[].slice.call(document.querySelectorAll('.gal img')),fb=[].slice.call(document.querySelectorAll('#ft button'));
+var cats={N2:'go',I8:'go',I5:'go to',I7:'go ex',I2:'ex',N1:'ex',I4:'to',I6:'in',I9:'in pi',N3:'in pi',I10:'in ca',N4:'in ca',N5:'in',R01:'go',R02:'ex',R03:'in',R04:'ca',R05:'go to',R06:'ex',R07:'in',R08:'pi',R09:'go to',R10:'ex',R11:'ca',R12:'to',R13:'go to',R14:'ex',R15:'in',R16:'pi',R17:'go',R18:'ex',R19:'in',R20:'ca',R21:'to',R22:'ex',R23:'in',R24:'pi',R25:'go to',R26:'ex',R27:'in',R28:'ca',R29:'go',R30:'ex',R31:'in pi',R32:'to',R33:'go',R34:'ex',R35:'in ca',R36:'ca',R37:'go',R38:'ex',R39:'in',R40:'pi',R41:'go',R42:'ex',R43:'in pi',R44:'ca',R45:'ex',R46:'in',R47:'ex',R48:'in ca',R49:'ca',R50:'in'},gi=[].slice.call(document.querySelectorAll('.gal img')),fb=[].slice.call(document.querySelectorAll('#ft button'));
 gi.forEach(function(i){i.dataset.k=' '+(cats[i.id]||'')+' '});
-fb.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');fb.forEach(function(x){x.classList.toggle('on',x===b)});gi.forEach(function(i){var s=f==='all'||i.dataset.k.indexOf(' '+f+' ')>-1;i.classList.toggle('off',!s);i.classList.remove('pop');if(s){void i.offsetWidth;i.classList.add('pop')}})})});
+var gl=document.querySelector('.gal'),mb=document.getElementById('more');function all(){gl.classList.remove('lim');mb.parentNode.hidden=true}mb.addEventListener('click',all);
+fb.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');all();fb.forEach(function(x){x.classList.toggle('on',x===b)});gi.forEach(function(i){var s=f==='all'||i.dataset.k.indexOf(' '+f+' ')>-1;i.classList.toggle('off',!s);i.classList.remove('pop');if(s){void i.offsetWidth;i.classList.add('pop')}})})});
 document.getElementById('rg').addEventListener('input',function(){document.getElementById('ba').style.setProperty('--p',this.value+'%')});
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(pl)}},{passive:true});
 })();
