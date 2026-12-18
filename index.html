@@ -78,6 +78,7 @@ footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{color:#fff}
 .leg{display:grid;gap:6px 30px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .leg span{color:#7f93a8}
 .bar{display:none}
+.bas{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.bas{grid-template-columns:1fr}}.bas figure{margin:0}.bas .ba{aspect-ratio:1;border-radius:20px}.bas figcaption{margin-top:10px;font-weight:700}
 .band{background:linear-gradient(135deg,var(--navy),#1d4b7d);color:#fff;padding:96px 0;text-align:center}
 .band p{font-size:clamp(26px,4.6vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1.14;max-width:900px;margin:0 auto}
 .band small{display:block;font-size:15px;font-weight:600;color:#8fc0f0;margin-bottom:16px;letter-spacing:.04em}
@@ -241,6 +242,11 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 </div></section>
 <dialog id="lb"><img alt=""></dialog>
 
+<section class="alt" id="avant-apres-chantiers"><div class="w">
+<h2 class="rv">Avant / après : nos chantiers</h2><p class="lead rv">Faites glisser chaque photo pour comparer avant et après les travaux.</p>
+<div class="bas"><figure class="rv"><div class="ba bx"><img src="images/AA-A-avant.jpg" alt="Avant : Maison avant la surélévation" loading="lazy"><div class="af"><img src="images/AA-A-apres.jpg" alt="Après : La même maison avec un étage en plus" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Surélévation d’une maison"></div><figcaption>Surélévation d’une maison</figcaption></figure><figure class="rv"><div class="ba bx"><img src="images/AA-B-avant.jpg" alt="Avant : Le terrain avant l’extension" loading="lazy"><div class="af"><img src="images/AA-B-apres.jpg" alt="Après : L’extension terminée avec sa terrasse en dallage" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Extension de maison"></div><figcaption>Extension de maison</figcaption></figure><figure class="rv"><div class="ba bx"><img src="images/AA-C-avant.jpg" alt="Avant : Le terrain creusé avant les travaux" loading="lazy"><div class="af"><img src="images/AA-C-apres.jpg" alt="Après : L’extension construite sur sa dalle" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Extension sur terrasse"></div><figcaption>Extension sur terrasse</figcaption></figure><figure class="rv"><div class="ba bx"><img src="images/AA-E-avant.jpg" alt="Avant : La cour avant les travaux" loading="lazy"><div class="af"><img src="images/AA-E-apres.jpg" alt="Après : L’extension terminée avec sa terrasse en bois" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Extension sur cour"></div><figcaption>Extension sur cour</figcaption></figure></div>
+</div></section>
+
 <section id="avant-apres"><div class="w">
 <h2 class="rv">Une maison qui sort de terre</h2><p class="lead rv">Faites glisser pour voir l’avancement du même chantier.</p>
 <div class="ba rv" id="ba"><img data-c="N2" alt="Chantier au stade du gros œuvre"><div class="af"><img data-c="I8" alt="Le même chantier avec charpente et menuiseries"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" id="rg" aria-label="Comparer avant et après"></div>
@@ -326,6 +332,7 @@ var mb=document.getElementById('more'),cf='all',nb=8;
 function show(an){var k=0;gi.forEach(function(i){var m=cf==='all'||i.dataset.k.indexOf(' '+cf+' ')>-1,s=m&&k<nb,was=!i.classList.contains('off');if(m)k++;i.classList.toggle('off',!s);if(s&&(an||!was)){i.classList.remove('pop');void i.offsetWidth;i.classList.add('pop')}});mb.parentNode.hidden=k<=nb}
 mb.addEventListener('click',function(){nb+=8;show(false)});show(false);
 fb.forEach(function(b){b.addEventListener('click',function(){cf=b.getAttribute('data-f');nb=8;fb.forEach(function(x){x.classList.toggle('on',x===b)});show(true)})});
+document.querySelectorAll('.bx input').forEach(function(r){r.addEventListener('input',function(){r.parentNode.style.setProperty('--p',r.value+'%')})});
 document.getElementById('rg').addEventListener('input',function(){document.getElementById('ba').style.setProperty('--p',this.value+'%')});
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(pl)}},{passive:true});
 })();
