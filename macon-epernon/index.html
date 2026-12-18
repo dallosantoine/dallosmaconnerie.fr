@@ -59,7 +59,7 @@ dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh}
 dialog::backdrop{background:rgba(0,0,0,.82)}
 dialog img{max-height:90vh;border-radius:12px;margin:auto}
 .zone{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:center}
-.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{background:var(--card);border:1px solid var(--bd);padding:9px 16px;border-radius:99px;font-weight:600;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips a{background:var(--card);border:1px solid var(--bd);padding:9px 16px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;color:var(--tx)}.chips a:hover{border-color:var(--pri)}.chips span{background:var(--card);border:1px solid var(--bd);padding:9px 16px;border-radius:99px;font-weight:600;font-size:15px}
 .zone .box{background:var(--navy);color:#fff;border-radius:20px;padding:30px}
 .zone .box b{font-size:44px;display:block;line-height:1;color:#8fc0f0}
 details{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px 22px;margin-bottom:12px}
@@ -78,6 +78,7 @@ footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{color:#fff}
 .leg{display:grid;gap:6px 30px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .leg span{color:#7f93a8}
 .bar{display:none}
+.bas{display:grid;gap:22px;grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.bas{grid-template-columns:1fr}}.bas figure{margin:0}.bas .ba{aspect-ratio:1;border-radius:20px}.bas figcaption{margin-top:10px;font-weight:700}
 .band{background:linear-gradient(135deg,var(--navy),#1d4b7d);color:#fff;padding:96px 0;text-align:center}
 .band p{font-size:clamp(26px,4.6vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1.14;max-width:900px;margin:0 auto}
 .band small{display:block;font-size:15px;font-weight:600;color:#8fc0f0;margin-bottom:16px;letter-spacing:.04em}
@@ -157,6 +158,8 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <p>À la limite des Yvelines et de l’Eure-et-Loir, Épernon et ses environs comptent beaucoup de maisons que l’on souhaite agrandir : une pièce en plus au rez-de-chaussée, un étage supplémentaire ou des combles aménagés.</p><p>Nous étudions avec vous la solution la plus adaptée à votre maison et à votre terrain, puis nous réalisons l’ensemble des travaux : maçonnerie, charpente, toiture, isolation, placo et carrelage.</p>
 </div></section>
 
+<section><div class="w"><h2>Avant / après</h2><p class="lead">Faites glisser chaque photo pour comparer avant et après les travaux.</p><div class="bas"><figure><div class="ba bx"><img src="/images/AA-C-avant.jpg" alt="Avant : Le terrain creusé avant les travaux" loading="lazy"><div class="af"><img src="/images/AA-C-apres.jpg" alt="Après : L’extension construite sur sa dalle" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Extension sur terrasse"></div><figcaption>Un de nos chantiers : extension sur terrasse</figcaption></figure><figure><div class="ba bx"><img src="/images/AA-E-avant.jpg" alt="Avant : La cour avant les travaux" loading="lazy"><div class="af"><img src="/images/AA-E-apres.jpg" alt="Après : L’extension terminée avec sa terrasse en bois" loading="lazy"></div><span class="tg l">Avant</span><span class="tg r">Après</span><div class="hn"></div><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : Extension sur cour"></div><figcaption>Un de nos chantiers : extension sur cour</figcaption></figure></div><p style="margin:24px 0 0"><a class="btn o" href="/#avant-apres-chantiers">Voir tous nos avant / après</a></p></div></section>
+
 <section class="alt"><div class="w">
 <h2>Nos travaux à Épernon et alentours</h2><p class="lead">Du gros œuvre aux finitions, une seule entreprise pour tout votre chantier.</p>
 <div class="g"><div class="card"><h3>Constructions neuves</h3><p>Fondations, murs, dalles et structure, jusqu’à la mise hors d’eau.</p></div><div class="card"><h3>Extensions et surélévations</h3><p>Une pièce en plus ou un étage : votre maison s’adapte à votre famille.</p></div><div class="card"><h3>Rénovation</h3><p>Maisons anciennes, granges, corps de ferme : on garde le charme, on refait le solide.</p></div><div class="card"><h3>Maçonnerie</h3><p>Murs en parpaings ou en pierre, ouvertures, murets, enduits et reprises.</p></div><div class="card"><h3>Charpente et toiture</h3><p>Mise hors d’eau de la maison, en lien direct avec le gros œuvre.</p></div><div class="card"><h3>Aménagements intérieurs</h3><p>Placo, isolation, carrelage et combles aménagés.</p></div></div>
@@ -196,6 +199,6 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <p style="margin:22px 0 0">© <span id="y"></span> EGD – Entreprise générale de bâtiment</p>
 </div></footer>
 <div class="bar"><a class="btn o" href="tel:+33699568516">Appeler</a><a class="btn" href="/#contact">Devis gratuit</a></div>
-<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>document.getElementById('y').textContent=new Date().getFullYear();document.querySelectorAll('.bx input').forEach(function(r){r.addEventListener('input',function(){r.parentNode.style.setProperty('--p',r.value+'%')})});</script>
 </body>
 </html>
