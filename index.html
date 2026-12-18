@@ -209,7 +209,6 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <img loading="lazy" id="R04" src="images/R04.jpg" alt="Salle de bains : baignoire et faïence posées">
 <img loading="lazy" id="R05" src="images/R05.jpg" alt="Charpente posée sur une construction en parpaings">
 <img loading="lazy" id="R06" src="images/R06.jpg" alt="Extension de maison avec soubassement en pierre">
-<img loading="lazy" id="R07" src="images/R07.jpg" alt="Salon rénové avec parquet en chêne">
 <img loading="lazy" id="R08" src="images/R08.jpg" alt="Plaques de plâtre et charpente apparente">
 <img loading="lazy" id="R09" src="images/R09.jpg" alt="Pignon en parpaings et charpente en cours de pose">
 <img loading="lazy" id="R10" src="images/R10.jpg" alt="Extension avec grande baie vitrée et terrasse en bois">
@@ -233,7 +232,6 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <img loading="lazy" id="R28" src="images/R28.jpg" alt="Salle d’eau carrelée avec douche">
 <img loading="lazy" id="R29" src="images/R29.jpg" alt="Garage en parpaings sur dalle béton">
 <img loading="lazy" id="R30" src="images/R30.jpg" alt="Extension enduite avec terrasse en dallage">
-<img loading="lazy" id="R31" src="images/R31.jpg" alt="Grande pièce sous charpente avec verrière">
 <img loading="lazy" id="R32" src="images/R32.jpg" alt="Liteaux posés sur toiture">
 <img loading="lazy" id="R33" src="images/R33.jpg" alt="Coulage d’une dalle béton avec camion pompe">
 <img loading="lazy" id="R34" src="images/R34.jpg" alt="Garage avec portes en bois">
@@ -250,7 +248,6 @@ section.hs{padding:0;height:380vh;position:relative}.stk{position:sticky;top:0;h
 <img loading="lazy" id="R45" src="images/R45.jpg" alt="Maison avec terrasse en dallage">
 <img loading="lazy" id="R46" src="images/R46.jpg" alt="Pièce lumineuse avec grandes baies vitrées">
 <img loading="lazy" id="R47" src="images/R47.jpg" alt="Terrasse en dallage avec marches arrondies">
-<img loading="lazy" id="R48" src="images/R48.jpg" alt="Cuisine sous escalier avec carrelage">
 <img loading="lazy" id="R49" src="images/R49.jpg" alt="Douche carrelée en grès effet bois">
 <img loading="lazy" id="R50" src="images/R50.jpg" alt="Pièce rénovée avec murs en pierre et parquet">
 </div>
@@ -337,7 +334,7 @@ if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.card').forEa
 document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.25)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform=''})})}
 document.querySelector('.intro img').src=document.querySelector('.brand img').src;
 addEventListener('resize',pl);pl();
-var cats={N2:'go',I8:'go',I5:'go to',I7:'go ex',I2:'ex',N1:'ex',I4:'to',I6:'in',I9:'in pi',N3:'in pi',I10:'in ca',N4:'in ca',N5:'in',R01:'go',R02:'ex',R03:'in',R04:'ca',R05:'go to',R06:'ex',R07:'in',R08:'pi',R09:'go to',R10:'ex',R11:'ca',R12:'to',R13:'go to',R14:'ex',R15:'in',R16:'pi',R17:'go',R18:'ex',R19:'in',R20:'ca',R21:'to',R22:'ex',R23:'in',R24:'pi',R25:'go to',R26:'ex',R27:'in',R28:'ca',R29:'go',R30:'ex',R31:'in pi',R32:'to',R33:'go',R34:'ex',R35:'in ca',R36:'ca',R37:'go',R38:'ex',R39:'in',R40:'pi',R41:'go',R42:'ex',R43:'in pi',R44:'ca',R45:'ex',R46:'in',R47:'ex',R48:'in ca',R49:'ca',R50:'in'},gi=[].slice.call(document.querySelectorAll('.gal img')),fb=[].slice.call(document.querySelectorAll('#ft button'));
+var cats={N2:'go',I8:'go',I5:'go to',I7:'go ex',I2:'ex',N1:'ex',I4:'to',I6:'in',I9:'in pi',N3:'in pi',I10:'in ca',N4:'in ca',N5:'in',R01:'go',R02:'ex',R03:'in',R04:'ca',R05:'go to',R06:'ex',R08:'pi',R09:'go to',R10:'ex',R11:'ca',R12:'to',R13:'go to',R14:'ex',R15:'in',R16:'pi',R17:'go',R18:'ex',R19:'in',R20:'ca',R21:'to',R22:'ex',R23:'in',R24:'pi',R25:'go to',R26:'ex',R27:'in',R28:'ca',R29:'go',R30:'ex',R32:'to',R33:'go',R34:'ex',R35:'in ca',R36:'ca',R37:'go',R38:'ex',R39:'in',R40:'pi',R41:'go',R42:'ex',R43:'in pi',R44:'ca',R45:'ex',R46:'in',R47:'ex',R49:'ca',R50:'in'},gi=[].slice.call(document.querySelectorAll('.gal img')),fb=[].slice.call(document.querySelectorAll('#ft button'));
 gi.forEach(function(i){i.dataset.k=' '+(cats[i.id]||'')+' '});
 var gl=document.querySelector('.gal'),mb=document.getElementById('more');function all(){gl.classList.remove('lim');mb.parentNode.hidden=true}mb.addEventListener('click',all);
 fb.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');all();fb.forEach(function(x){x.classList.toggle('on',x===b)});gi.forEach(function(i){var s=f==='all'||i.dataset.k.indexOf(' '+f+' ')>-1;i.classList.toggle('off',!s);i.classList.remove('pop');if(s){void i.offsetWidth;i.classList.add('pop')}})})});
